@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# Virtual Environment
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment variables
+.env
+
+# Logs
+*.log
+
+# Local development
+.DS_Store
+
+# GCP
+*.key.json
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local database
+*.sqlite3
+*.sqlite3-journal
+
+# Node.js
+node_modules/
+
+# Build directories
+/dist
+/build
